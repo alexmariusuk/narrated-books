@@ -1,0 +1,1 @@
+Redirect: site-ul s-a mutat la https://vexoris-solutions.github.io/narrated-books/ (repo: https://github.com/vexoris-solutions/narrated-books). Nu sterge acest repo: adresa veche e folosita in Google OAuth si pe canalul YouTube.
